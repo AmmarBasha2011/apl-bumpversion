@@ -3,7 +3,7 @@
  "package": "bumpversion",
  "version": "1.0.0",
  "title": "مكتبة bumpversion للغة APL",
- "description": "مكتبة bumpversion للغة APL. كلمات عربية للغة APL تلف حزمة bumpversion.",
+ "description": "رفع إصدار البرنامج بأمر واحد بأسماء عربية: الالتزام في نظام التحكم وفحص صلاحيته.",
  "entry": "bumpversion_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
