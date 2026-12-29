@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة bumpversion للغة APL
 
 مكتبة bumpversion للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bumpversion`.
